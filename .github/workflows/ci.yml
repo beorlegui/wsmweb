@@ -29,6 +29,9 @@ jobs:
       - name: Comprobar tipos
         run: npx tsc --noEmit
 
+      - name: Pasar las pruebas
+        run: npm test -- --watchAll=false
+
       - name: Compilar
         env:
           CI: "false"
